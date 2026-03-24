@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Strawberry Dream",
+    "image": "images/flavour1.svg",
+    "calories": 180,
+    "type": "fruit"
+  },
+  {
+    "name": "Chocolate Storm",
+    "image": "images/flavour2.svg",
+    "calories": 260,
+    "type": "dessert"
+  },
+  {
+    "name": "Mint Galaxy",
+    "image": "images/flavour3.svg",
+    "calories": 150,
+    "type": "fresh"
+  },
+  {
+    "name": "Vanilla Cloud",
+    "image": "images/flavour4.svg",
+    "calories": 210,
+    "type": "classic"
+  },
+  {
+    "name": "Blueberry Thunder",
+    "image": "images/flavour5.svg",
+    "calories": 190,
+    "type": "fruit"
+  },
+  {
+    "name": "Caramel Volcano",
+    "image": "images/flavour6.svg",
+    "calories": 290,
+    "type": "dessert"
+  }
+]
