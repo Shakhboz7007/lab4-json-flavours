@@ -22,3 +22,22 @@ h1 {
   width: 200px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
+
+/* TYPE COLORS */
+.fruit {
+  color: red;
+}
+.dessert {
+  color: purple;
+}
+
+.fresh {
+  color: green;
+}
+
+.classic {
+  color: orange;
+}
+h3 {
+  font-size: 18px;
+}
