@@ -40,4 +40,9 @@ h1 {
 }
 h3 {
   font-size: 18px;
+}.fruit {
+  color: red;
+}
+p {
+  margin: 5px 0;
 }
