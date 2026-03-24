@@ -46,3 +46,7 @@ h3 {
 p {
   margin: 5px 0;
 }
+#flavourContainer div {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
