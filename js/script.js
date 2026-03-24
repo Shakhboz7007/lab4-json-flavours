@@ -4,9 +4,11 @@ async function loadFlavours() {
     const data = await response.json();
 
     const container = document.getElementById("flavourContainer");
+    container.innerHTML = "";
 
     data.forEach(flavour => {
       const div = document.createElement("div");
+      div.style.border = "1px solid #ddd";
 
       let level = "";
 
@@ -28,6 +30,10 @@ async function loadFlavours() {
       container.appendChild(div);
     });
 
+    const summary = document.getElementById("summary");
+    summary.innerHTML = `
+      <h2>Total Flavours: ${data.length}</h2>
+    `;
   } catch (error) {
     console.log("Error:", error);
   }
